@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Non-Preemptive Multilevel Queue Scheduling</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>NON-PREEMPTIVE MULTILEVEL QUEUE SCHEDULING</h1>
+
+<div class="container">
+    
+    <!-- Progress Bars -->
+    <div class="row queue-row">
+        <span class="queue-label">1st Level</span>
+
+        <div class="bar-wrapper">
+            <div class="progress-bar" id="level1"></div>
+            <div class="time-row"></div>
+        </div>
+        
+        <select id="algorithm1" class="dropdown">
+            <option value="" selected disabled>Select Scheduling</option>
+            <option value="FCFS">First Come - First Serve</option>
+            <option value="Priority">Priority Scheduling</option>
+            <option value="SJF">Shortest Job First</option>
+        </select>
+    </div>
+
+    <div class="row queue-row">
+        <span class="queue-label">2nd Level</span>
+
+        <div class="bar-wrapper">
+            <div class="progress-bar" id="level2"></div>
+            <div class="time-row"></div>
+        </div>
+
+        <select id="algorithm2" class="dropdown">
+            <option value="" selected disabled>Select Scheduling</option>
+            <option value="FCFS">First Come - First Serve</option>
+            <option value="Priority">Priority Scheduling</option>
+            <option value="SJF">Shortest Job First</option>
+        </select>
+    </div>
+
+    <div class="row queue-row">
+        <span class="queue-label">3rd Level</span>
+        
+        <div class="bar-wrapper">
+            <div class="progress-bar" id="level3"></div>
+            <div class="time-row"></div>
+        </div>
+
+        <select id="algorithm3" class="dropdown">
+            <option value="" selected disabled>Select Scheduling</option>
+            <option value="FCFS">First Come - First Serve</option>
+            <option value="Priority">Priority Scheduling</option>
+            <option value="SJF">Shortest Job First</option>
+        </select>
+    </div>
+    
+    <div class="row queue-row">
+        <span class="queue-label">CPU</span>
+
+        <div class="bar-wrapper">
+            <div class="progress-bar" id="CPUQueue"></div>
+            <div class="time-row"></div>
+        </div>
+
+        <!-- Placeholder to align with dropdowns -->
+        <div class="dropdown placeholder"></div>
+    </div>
+
+    <!-- Table + Text Fields -->
+    <div class="main-section">
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Processes</th>
+                        <th>Arrival Time</th>
+                        <th>Burst Time</th>
+                        <th>Priority</th>
+                        <th>Level</th>
+                    </tr>
+                </thead>
+                <tbody id="processTableBody">
+                    <!-- Dynamic rows -->
+                </tbody>
+            </table>
+        </div>
+
+
+        <!-- Text Inputs -->
+        <div class="side-panel">
+            <div class="field-group">
+                <label>NUMBER OF PROCESSES</label>
+                <input class="text-field" type="number" id="numProcesses">
+            </div>
+            <div class="field-group">
+                <label>AVERAGE WAITING TIME</label>
+                <input id="avgWT" class="text-field" disabled>
+            </div>
+            <div class="field-group">
+                <label>AVERAGE TURNAROUND TIME</label>
+                <input id="avgTAT" class="text-field" disabled>
+            </div>
+            <div class="field-group">
+                <label>THROUGHPUT</label>
+                <input id="throughput" class="text-field" disabled>
+            </div>
+        </div>
+    </div>
+
+        <!-- Time Note -->
+    <div style="text-align: left; margin-top: 10px; font-size: 14px; font-weight: bold; color: #ddd;">
+        Time is in Milliseconds (ms)
+    </div>
+
+
+    <!-- Buttons Section -->
+    <div class="btn-section">
+        <button id="executeBtn" class="btn btn-execute">Execute Process</button>
+        <button id="abortBtn" class="btn btn-abort" disabled>Abort</button>
+    </div>
+
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>

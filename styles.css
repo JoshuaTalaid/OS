@@ -1,0 +1,192 @@
+ body {
+        font-family: Arial, sans-serif;
+        background: #ffffff;
+        text-align: center;
+        margin: 0;
+        padding: 20px;
+        background-image: url("bg.png");
+    }
+
+    h1 {
+        font-size: 28px;
+        margin-bottom: 40px;
+        color: #ddd;
+    }
+
+    .container {
+        width: 90%;
+        margin: auto;
+    }
+
+    .row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 15px 0;
+    }
+
+    .progress-bar {
+        height: 50px;
+        display: flex;
+        justify-content: flex-start;
+        align-items: stretch;
+        background: #ddd;
+    }
+
+    .dropdown {
+        width: 220px;
+        height: 45px;
+        border: 2px solid rgb(255, 255, 255);
+        border-radius: 6px;
+        background: white;
+        font-size: 18px;
+        cursor: pointer;
+    }
+
+    .label {
+        margin-top: 10px;
+        font-size: 14px;
+        font-weight: bold;
+        color: #ddd;
+    }
+
+    table {
+        width: 50%;
+        border-collapse: collapse;
+        margin-top: 40px;
+    }
+
+    table, th, td {
+        border: 2px solid rgb(255, 255, 255);
+        font-size: 18px;
+    }
+
+    th, td {
+        padding: 10px;
+        text-align: center;
+    }
+
+    .side-panel {
+        width: 40%;
+        text-align: left;
+    }
+
+    .field-group {
+        padding: 12px 0;
+    }
+
+    .text-field {
+        width: 90%;
+        height: 45px;
+        border: none;
+        background: #55c2d4;
+        border-radius: 6px;
+        font-size: 16px;
+        color: rgb(0, 0, 0);
+        padding-left: 10px;
+    }
+
+    .main-section {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 20px;
+        color: #ddd;
+    }
+
+    /* Buttons */
+    .btn-section {
+        margin-top: 40px;
+    }
+    .btn {
+        width: 200px;
+        height: 50px;
+        font-size: 18px;
+        font-weight: bold;
+        border-radius: 6px;
+        cursor: pointer;
+        margin: 0 10px;
+    }
+    .btn-execute {
+        background: #0076c2;
+        color: white;
+        border: none;
+    }
+    .btn-abort {
+        background: #b8b8b8;
+        color: white;
+        border: none;
+        cursor: not-allowed;
+    }
+
+    .table-container {
+        width: 95%;        /* Ensures same width as original table */
+        max-height: 440px;  /* Keeps table height controlled */
+        overflow-y: auto;   /* Enables scrolling only inside */
+        overflow-x: hidden; /* Prevents horizontal scroll bar */
+        display: block;     /* Ensures scrolling applies correctly */
+    }
+
+
+    .table-container table {
+        width: 95%;
+        border-collapse: collapse;
+    }
+
+    .table-container th,
+    .table-container td {
+        text-align: center;
+        padding: 8px;
+        color: #ddd;
+    }
+
+    .queue-row {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .queue-label {
+        width: 120px;
+        text-align: right;
+        font-weight: bold;
+        font-size: 16px;
+        color: #ddd;
+    }
+
+    .placeholder {
+        visibility: hidden;   /* Takes space but not visible */
+    }
+
+    
+    .time-row {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        color: #ddd;
+        width: 100%;
+        height: 20px;
+
+        pointer-events: none;
+    }
+
+    .time-marker {
+        position: absolute;
+        transform: translateX(-50%); /* center on boundary */
+        font-size: 12px;
+        font-weight: bold;
+        white-space: nowrap;
+    }
+
+    .time-block {
+        text-align: center;
+        border-top: 2px solid rgb(0, 0, 0);
+        padding-top: 2px;
+        white-space: nowrap;
+    }
+
+    .bar-wrapper {
+        position: relative;
+        width: 70%;
+        height: 70px;         
+    }
+        
